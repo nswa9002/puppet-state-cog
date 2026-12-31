@@ -1,0 +1,22 @@
+{
+  "author": [
+    "PuppetState contributors"
+  ],
+  "description": "Once a day scans puppets via the NationStates API for new logins and posts bank/cards/packs/issues for changed puppets to a set channel. Report carries a Run JunkDaJunk button (configurable junk/gift rules, API prepare+execute). Owner-only commands; passwords via DM only.",
+  "min_bot_version": "3.5.0",
+  "min_python_version": [
+    3,
+    9,
+    0
+  ],
+  "name": "PuppetState",
+  "requirements": [
+    "aiohttp"
+  ],
+  "short": "Daily NationStates puppet login/card report with JunkDaJunk button.",
+  "tags": [
+    "nationstates",
+    "cards"
+  ],
+  "type": "COG"
+}
